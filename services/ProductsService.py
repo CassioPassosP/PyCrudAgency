@@ -1,7 +1,6 @@
 from dataclasses import dataclass
 
-@dataclass
-class Products:
+class ProductsService:
     id: int
     name: str
     describe: str

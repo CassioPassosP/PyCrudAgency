@@ -1,7 +1,6 @@
 from dataclasses import dataclass
 
-@dataclass
-class Transactions:
+class TransactionsService:
     id: int
     value: float
     category: str

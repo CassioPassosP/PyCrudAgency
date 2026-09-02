@@ -2,9 +2,7 @@ from dataclasses import dataclass
 
 from entity.OrdersEntity import Orders
 
-
-@dataclass
-class User:
+class UserService:
     id: int
     name: str
     email: str
